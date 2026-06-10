@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - main
-      - claude/fix-github-pages-error-BB1g0
+      - claude/build-app-homepage-NCZsi
   workflow_dispatch:
 
 permissions:
